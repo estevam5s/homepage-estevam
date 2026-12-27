@@ -22,6 +22,14 @@ Página estática em HTML, CSS e JavaScript, com visual cyberpunk. A pasta `stre
 
 </div>
 
+
+## Situação em 27/12/2026
+
+- Saíram os links para o servidor antigo e para painéis privados, o chat do Dify e os ícones carregados de outro site.
+- Os ícones ficam em `icones.svg` (Font Awesome Free 6.5.1, CC BY 4.0).
+- Nove documentos em `/legal`, página `404.html`, `sitemap.xml`, `robots.txt` e cabeçalhos de segurança em `vercel.json`.
+- A pasta `streamlit/` não é publicada (`.vercelignore`).
+
 ---
 
 ## 📑 Sumário

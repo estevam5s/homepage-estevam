@@ -1,498 +1,468 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Estevam Souza - Hub Digital">
-    <title>Estevam Souza - Hub Digital</title>
-    <link rel="icon" href="favicon.png">
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Hub Digital de Estevam Souza</title><meta name="description" content="Links de Estevam Souza: sites próprios, ferramentas de desenvolvimento, nuvem, segurança, inteligência artificial e vagas."><meta name="author" content="Estevam Souza"><link rel="canonical" href="https://homepage-estevam.vercel.app/"><meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:url" content="https://homepage-estevam.vercel.app/"><meta property="og:site_name" content="Hub Digital"><meta property="og:title" content="Hub Digital de Estevam Souza"><meta property="og:description" content="Links de Estevam Souza: sites próprios, ferramentas de desenvolvimento, nuvem, segurança, inteligência artificial e vagas."><meta property="og:image" content="https://homepage-estevam.vercel.app/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Hub Digital de Estevam Souza"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Hub Digital de Estevam Souza"><meta name="twitter:description" content="Links de Estevam Souza: sites próprios, ferramentas de desenvolvimento, nuvem, segurança, inteligência artificial e vagas."><meta name="twitter:image" content="https://homepage-estevam.vercel.app/og.png"><meta name="theme-color" content="#000814"><link rel="icon" type="image/png" href="/favicon.png"><link rel="apple-touch-icon" href="/favicon.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Hub Digital", "url": "https://homepage-estevam.vercel.app", "inLanguage": "pt-BR", "author": {"@type": "Person", "name": "Estevam Souza", "jobTitle": "Desenvolvedor", "url": "https://www.estevamsouza.com.br", "sameAs": ["https://github.com/estevam5s", "https://www.linkedin.com/in/estevam-souza"]}}</script>
     <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <script>
-        window.difyChatbotConfig = { token: 'SHSExuFO0XD8jAZj' }
-    </script>
-    <script src="https://udify.app/embed.min.js" id="SHSExuFO0XD8jAZj" defer></script>
 </head>
 <body>
-    <div class="container">
+    <a href="#links" class="pula">Ir para os links</a>
+    <main class="container">
         <div class="profile">
             <div class="profile-image">
-                <img src="profile.png" alt="Estevam Souza" class="glow-effect">
+                <img src="profile.png" alt="Estevam Souza" class="glow-effect" width="200" height="200">
             </div>
             <h1 class="cyber-text">Estevam Souza</h1>
-            <p class="cyber-subtitle">Desenvolvedor Full Stack & Especialista em IA</p>
+            <p class="cyber-subtitle">Desenvolvedor full stack e especialista em IA</p>
         </div>
 
         <div class="search-container">
             <div class="search-box">
-                <i class="fas fa-search search-icon"></i>
-                <input type="text" 
+                <svg class="ic search-icon" aria-hidden="true"><use href="/icones.svg#search"/></svg>
+                <input type="search" 
                        class="search-input" 
                        placeholder="Pesquisar links..." 
                        id="searchInput" 
+                       aria-label="Pesquisar links" 
                        autocomplete="off">
                 <div class="search-line"></div>
             </div>
+            <p class="aviso" id="aviso" role="status"></p>
         </div>
 
-        <div class="sections">
+        <div class="sections" id="links">
             <!-- Serviços -->
-            <div class="section">
+            <section class="section">
                 <div class="section-header">
-                    <h2>Serviços</h2>
-                    <span class="category-count">9 links</span>
+                    <h2>Meus sistemas</h2>
+                    <span class="category-count">4 links</span>
                 </div>
                 <div class="links">
-                    <a href="https://dify.estevamsouza.com.br" class="link">
-                        <i class="fas fa-server"></i>
-                        <span class="link-text">Dify</span>
-                        <div class="link-hover-effect"></div>
+                    <a href="https://projetos.sysresearch.com.br" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#server"/></svg>
+                        <span class="link-text">Projetos no ar</span>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
-                    <a href="http://145.223.27.163:3000/app/accounts/1/dashboard" class="link">
-                        <i class="fas fa-comments"></i>
-                        <span class="link-text">Chatwoot</span>
-                        <div class="link-hover-effect"></div>
+                    <a href="https://alloy.estevamsouza.com.br" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#terminal"/></svg>
+                        <span class="link-text">Alloy, linguagem de programação</span>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
-                    <a href="http://145.223.27.163:8585/console/login?redirect_url=%2F" class="link">
-                        <i class="fas fa-database"></i>
-                        <span class="link-text">Hasura</span>
-                        <div class="link-hover-effect"></div>
+                    <a href="https://lojaextensoes.sysresearch.com.br" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#cube"/></svg>
+                        <span class="link-text">Extensões do VS Code</span>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
-                    <a href="http://145.223.27.163:8080/manager/" class="link">
-                        <i class="fas fa-code-branch"></i>
-                        <span class="link-text">Evolution</span>
-                        <div class="link-hover-effect"></div>
-                    </a>
-                    <a href="https://typebot.estevamsouza.com.br" class="link">
-                        <i class="fas fa-robot"></i>
-                        <span class="link-text">Typebot</span>
-                        <div class="link-hover-effect"></div>
-                    </a>
-                    <a href="http://145.223.27.163:5678/home/workflows" class="link">
-                        <i class="fas fa-network-wired"></i>
-                        <span class="link-text">n8n</span>
-                        <div class="link-hover-effect"></div>
-                    </a>
-                    <a href="https://145.223.27.163:9443/#!/home" class="link">
-                        <i class="fas fa-ship"></i>
-                        <span class="link-text">Portainer</span>
-                        <div class="link-hover-effect"></div>
-                    </a>
-                    <!-- Novos links -->
-                    <a href="http://145.223.27.163:8443/login?folder=/home/coder&to=" class="link">
-                        <i class="fas fa-code"></i>
-                        <span class="link-text">Code Server (VSCode)</span>
-                        <div class="link-hover-effect"></div>
-                    </a>
-                    <a href="https://hpanel.hostinger.com/vps/678324/overview" class="link">
-                        <i class="fas fa-server"></i>
-                        <span class="link-text">VPS Hostinger</span>
-                        <div class="link-hover-effect"></div>
+                    <a href="https://digitar.estevamsouza.com.br" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#code"/></svg>
+                        <span class="link-text">Teclado Vivo, treino de digitação</span>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
                 </div>
-            </div>
+            </section>
 
             <!-- Portfólio -->
-            <div class="section">
+            <section class="section">
                 <div class="section-header">
                     <h2>Portfólio</h2>
                     <span class="category-count">8 links</span>
                 </div>
                 <div class="links">
-                    <a href="https://landingpage.estevamsouza.com.br" class="link">
-                        <i class="fas fa-globe"></i>
+                    <a href="https://landingpage-estevam.vercel.app" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#globe"/></svg>
                         <span class="link-text">Landing Page</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
-                    <a href="https://www.linkedin.com/in/estevam-souza" class="link">
-                        <i class="fab fa-linkedin"></i>
+                    <a href="https://www.linkedin.com/in/estevam-souza" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#linkedin"/></svg>
                         <span class="link-text">LinkedIn</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
-                    <a href="https://blog.estevamsouza.com.br" class="link">
-                        <i class="fas fa-blog"></i>
+                    <a href="https://blog-estevam.vercel.app" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#blog"/></svg>
                         <span class="link-text">Blog</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
-                    <a href="https://www.estevamsouza.com.br" class="link">
-                        <i class="fas fa-user"></i>
+                    <a href="https://www.estevamsouza.com.br" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#user"/></svg>
                         <span class="link-text">Website</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
-                    <a href="https://newsletter.estevamsouza.com.br" class="link">
-                        <i class="fas fa-envelope"></i>
+                    <a href="https://newsletter-estevam.vercel.app" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#envelope"/></svg>
                         <span class="link-text">Newsletter</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
-                    <a href="https://artigos.estevamsouza.com.br" class="link">
-                        <i class="fas fa-file-alt"></i>
+                    <a href="https://artigos-estevam.vercel.app" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#file-alt"/></svg>
                         <span class="link-text">Artigos</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
-                    <a href="https://setup.estevamsouza.com.br" class="link">
-                        <i class="fas fa-desktop"></i>
+                    <a href="https://setup-estevam.vercel.app" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#desktop"/></svg>
                         <span class="link-text">Setup</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
-                    <a href="https://vscode.estevamsouza.com.br" class="link">
-                        <i class="fas fa-code"></i>
+                    <a href="https://vscode-estevam.vercel.app" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#code"/></svg>
                         <span class="link-text">VSCode</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
                 </div>
-            </div>
+            </section>
 
             <!-- Templates e Serviços -->
-            <div class="section">
+            <section class="section">
                 <div class="section-header">
-                    <h2>Templates & Serviços</h2>
+                    <h2>Templates e Serviços</h2>
                     <span class="category-count">7 links</span>
                 </div>
                 <div class="links">
-                    <a href="https://render.com" class="link">
-                        <i class="fas fa-server"></i>
+                    <a href="https://render.com" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#server"/></svg>
                         <span class="link-text">Render</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
-                    <a href="https://railway.com" class="link">
-                        <i class="fas fa-train"></i>
+                    <a href="https://railway.com" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#train"/></svg>
                         <span class="link-text">Railway</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
-                    <a href="https://mailchimp.com/pt-br" class="link">
-                        <i class="fab fa-mailchimp"></i>
+                    <a href="https://mailchimp.com/pt-br" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#mailchimp"/></svg>
                         <span class="link-text">MailChimp</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
-                    <a href="https://elements.envato.com/pt-br/web-templates" class="link">
-                        <i class="fas fa-palette"></i>
+                    <a href="https://elements.envato.com/pt-br/web-templates" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#palette"/></svg>
                         <span class="link-text">Envato Elements Templates</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
-                    <a href="https://www.templatemonster.com" class="link">
-                        <i class="fas fa-brush"></i>
+                    <a href="https://www.templatemonster.com" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#brush"/></svg>
                         <span class="link-text">Template Monster</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
-                    <a href="https://themeforest.net/category/all" class="link">
-                        <i class="fas fa-store"></i>
+                    <a href="https://themeforest.net/category/all" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#store"/></svg>
                         <span class="link-text">ThemeForest</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
-                    <a href="https://www.zoho.com/pt-br/mail" class="link">
-                        <i class="fas fa-envelope"></i>
+                    <a href="https://www.zoho.com/pt-br/mail" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#envelope"/></svg>
                         <span class="link-text">Zoho Mail</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
                 </div>
-            </div>
+            </section>
 
             <!-- Currículo e Vagas -->
-            <div class="section">
+            <section class="section">
                 <div class="section-header">
-                    <h2>Currículo & Vagas</h2>
+                    <h2>Currículo e Vagas</h2>
                     <span class="category-count">4 links</span>
                 </div>
                 <div class="links">
-                    <a href="https://www.linkedin.com/in/estevam-souza/overlay/1730776596333/single-media-viewer/?type=DOCUMENT&profileId=ACoAACm6b_QBezL5lfr48f3yqBlHmvETB2WMPt4" class="link">
-                        <i class="fas fa-file-pdf"></i>
-                        <span class="link-text">Currículo LinkedIn</span>
-                        <div class="link-hover-effect"></div>
+                    <a href="https://curriculo-estevam.vercel.app" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#file-pdf"/></svg>
+                        <span class="link-text">Currículo</span>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
-                    <a href="https://profile.indeed.com/p/estevams-2704c7s" class="link">
-                        <i class="fas fa-briefcase"></i>
+                    <a href="https://profile.indeed.com/p/estevams-2704c7s" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#briefcase"/></svg>
                         <span class="link-text">Indeed Profile</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
-                    <a href="https://remoteok.com" class="link">
-                        <i class="fas fa-laptop-house"></i>
+                    <a href="https://remoteok.com" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#laptop-house"/></svg>
                         <span class="link-text">Remote OK</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
-                    <a href="https://startup.jobs/" class="link">
-                        <i class="fas fa-rocket"></i>
+                    <a href="https://startup.jobs/" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#rocket"/></svg>
                         <span class="link-text">Startup Jobs</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
                 </div>
-            </div>
+            </section>
 
             <!-- Domínios e Hosting -->
-            <div class="section">
+            <section class="section">
                 <div class="section-header">
-                    <h2>Domínios & Hosting</h2>
+                    <h2>Domínios e Hosting</h2>
                     <span class="category-count">8 links</span>
                 </div>
                 <div class="links">
-                    <a href="https://vercel.com/domains" class="link">
-                        <i class="fas fa-globe"></i>
+                    <a href="https://vercel.com/domains" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#globe"/></svg>
                         <span class="link-text">Vercel Domains</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
-                    <a href="https://registro.br" class="link">
-                        <i class="fas fa-server"></i>
+                    <a href="https://registro.br" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#server"/></svg>
                         <span class="link-text">Registro.br</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
-                    <a href="https://www.netlify.com" class="link">
-                        <i class="fas fa-cloud"></i>
+                    <a href="https://www.netlify.com" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#cloud"/></svg>
                         <span class="link-text">Netlify</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
-                    <a href="https://hpanel.hostinger.com/websites" class="link">
-                        <i class="fas fa-server"></i>
+                    <a href="https://www.hostinger.com.br" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#server"/></svg>
                         <span class="link-text">Hostinger</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
-                    <a href="https://id.heroku.com/login" class="link">
-                        <i class="fas fa-cloud-upload-alt"></i>
+                    <a href="https://www.heroku.com" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#cloud-upload-alt"/></svg>
                         <span class="link-text">Heroku</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
-                    <a href="https://streamlit.io/" class="link">
-                        <i class="fas fa-stream"></i>
+                    <a href="https://streamlit.io/" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#stream"/></svg>
                         <span class="link-text">Streamlit</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
-                    <a href="https://www.godaddy.com/pt-br/dominios" class="link">
-                        <i class="fas fa-globe"></i>
+                    <a href="https://www.godaddy.com/pt-br/dominios" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#globe"/></svg>
                         <span class="link-text">GoDaddy</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
-                    <a href="https://www.hostgator.com.br/registro-de-dominio/" class="link">
-                        <i class="fas fa-server"></i>
+                    <a href="https://www.hostgator.com.br/registro-de-dominio/" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#server"/></svg>
                         <span class="link-text">HostGator</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
                 </div>
-            </div>
+            </section>
 
             <!-- Desenvolvimento -->
-            <div class="section">
+            <section class="section">
                 <div class="section-header">
                     <h2>Desenvolvimento</h2>
                     <span class="category-count">3 links</span>
                 </div>
                 <div class="links">
-                    <a href="https://vscode.dev" class="link">
-                        <i class="fas fa-code"></i>
+                    <a href="https://vscode.dev" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#code"/></svg>
                         <span class="link-text">VSCode Web</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
-                    <a href="https://codepen.io/estevam5s" class="link">
-                        <i class="fab fa-codepen"></i>
+                    <a href="https://codepen.io/estevam5s" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#codepen"/></svg>
                         <span class="link-text">CodePen</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
-                    <a href="https://docs.nestjs.com" class="link">
-                        <i class="fas fa-book"></i>
+                    <a href="https://docs.nestjs.com" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#book"/></svg>
                         <span class="link-text">NestJS Docs</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
                 </div>
-            </div>
+            </section>
 
             <!-- IoT -->
-            <div class="section">
+            <section class="section">
                 <div class="section-header">
-                    <h2>IoT & Desenvolvimento</h2>
+                    <h2>IoT e Desenvolvimento</h2>
                     <span class="category-count">3 links</span>
                 </div>
                 <div class="links">
-                    <a href="https://www.amazon.com/ap/signin" class="link">
-                        <i class="fab fa-amazon"></i>
+                    <a href="https://developer.amazon.com/alexa" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#amazon"/></svg>
                         <span class="link-text">Alexa Skills Development</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
                     <!-- Novos links -->
-                    <a href="https://app.arduino.cc/" class="link">
-                        <i class="fas fa-microchip"></i>
+                    <a href="https://app.arduino.cc/" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#microchip"/></svg>
                         <span class="link-text">Arduino</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
-                    <a href="https://aws.amazon.com/pt/free/" class="link">
-                        <i class="fab fa-aws"></i>
+                    <a href="https://aws.amazon.com/pt/free/" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#aws"/></svg>
                         <span class="link-text">AWS Free Tier</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
                 </div>
-            </div>
+            </section>
 
             <!-- Cyber Segurança -->
-            <div class="section">
+            <section class="section">
                 <div class="section-header">
                     <h2>Cyber Segurança</h2>
                     <span class="category-count">8 links</span>
                 </div>
                 <div class="links">
-                    <a href="https://tryhackme.com/r/hacktivities" class="link">
-                        <i class="fas fa-shield-alt"></i>
+                    <a href="https://tryhackme.com/r/hacktivities" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#shield-alt"/></svg>
                         <span class="link-text">TryHackMe</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
-                    <a href="https://www.hispy.io" class="link">
-                        <i class="fas fa-user-secret"></i>
+                    <a href="https://www.hispy.io" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#user-secret"/></svg>
                         <span class="link-text">Hispy</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
-                    <a href="https://www.exploit-db.com" class="link">
-                        <i class="fas fa-bug"></i>
+                    <a href="https://www.exploit-db.com" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#bug"/></svg>
                         <span class="link-text">Exploit-DB</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
-                    <a href="https://forums.kali.org" class="link">
-                        <i class="fas fa-dragon"></i>
+                    <a href="https://forums.kali.org" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#dragon"/></svg>
                         <span class="link-text">Kali Forums</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
-                    <a href="https://www.exploit-db.com/google-hacking-database" class="link">
-                        <i class="fab fa-google"></i>
+                    <a href="https://www.exploit-db.com/google-hacking-database" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#google"/></svg>
                         <span class="link-text">Google Hacking DB</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
-                    <a href="https://www.offsec.com" class="link">
-                        <i class="fas fa-graduation-cap"></i>
+                    <a href="https://www.offsec.com" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#graduation-cap"/></svg>
                         <span class="link-text">OffSec</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
-                    <a href="https://www.shodan.io" class="link">
-                        <i class="fas fa-search"></i>
+                    <a href="https://www.shodan.io" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#search"/></svg>
                         <span class="link-text">Shodan</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
-                    <a href="https://wifipumpkin3.github.io/docs/getting-started" class="link">
-                        <i class="fas fa-wifi"></i>
+                    <a href="https://wifipumpkin3.github.io/docs/getting-started" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#wifi"/></svg>
                         <span class="link-text">WiFi Pumpkin</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
                 </div>
-            </div>
+            </section>
 
             <!-- IA -->
-            <div class="section">
+            <section class="section">
                 <div class="section-header">
                     <h2>Inteligência Artificial</h2>
                     <span class="category-count">10 links</span>
                 </div>
                 <div class="links">
-                    <a href="https://claude.ai" class="link">
-                        <i class="fas fa-brain"></i>
+                    <a href="https://claude.ai" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#brain"/></svg>
                         <span class="link-text">Claude AI</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
-                    <a href="https://chatgpt.com/auth/login" class="link">
-                        <i class="fas fa-robot"></i>
+                    <a href="https://chatgpt.com" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#robot"/></svg>
                         <span class="link-text">ChatGPT</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
-                    <a href="https://www.perplexity.ai" class="link">
-                        <i class="fas fa-lightbulb"></i>
+                    <a href="https://www.perplexity.ai" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#lightbulb"/></svg>
                         <span class="link-text">Perplexity AI</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
-                    <a href="https://gemini.google.com" class="link">
-                        <i class="fab fa-google"></i>
+                    <a href="https://gemini.google.com" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#google"/></svg>
                         <span class="link-text">Google Gemini</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
-                    <a href="https://www.blackbox.ai" class="link">
-                        <i class="fas fa-cube"></i>
+                    <a href="https://www.blackbox.ai" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#cube"/></svg>
                         <span class="link-text">Blackbox AI</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
-                    <a href="https://copilot.microsoft.com" class="link">
-                        <i class="fab fa-microsoft"></i>
+                    <a href="https://copilot.microsoft.com" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#microsoft"/></svg>
                         <span class="link-text">Microsoft Copilot</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
-                    <a href="https://mapify.so/pt/editor" class="link">
-                        <i class="fas fa-map"></i>
+                    <a href="https://mapify.so/pt/editor" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#map"/></svg>
                         <span class="link-text">Mapify</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
-                    <a href="https://www.cognition.ai/blog/introducing-devin" class="link">
-                        <i class="fas fa-microchip"></i>
+                    <a href="https://www.cognition.ai/blog/introducing-devin" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#microchip"/></svg>
                         <span class="link-text">Devin AI</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
-                    <a href="https://platform.openai.com/playground" class="link">
-                        <i class="fas fa-flask"></i>
+                    <a href="https://platform.openai.com/playground" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#flask"/></svg>
                         <span class="link-text">OpenAI Playground</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
-                    <a href="https://www.crewai.com/" class="link">
-                        <i class="fas fa-users"></i>
+                    <a href="https://www.crewai.com/" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#users"/></svg>
                         <span class="link-text">CrewAI</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
                 </div>
-            </div>
+            </section>
 
             <!-- Nuvem -->
-            <div class="section">
+            <section class="section">
                 <div class="section-header">
-                    <h2>Cloud & DevOps</h2>
+                    <h2>Cloud e DevOps</h2>
                     <span class="category-count">2 links</span>
                 </div>
                 <div class="links">
-                    <a href="https://www.digitalocean.com" class="link">
-                        <i class="fab fa-digital-ocean"></i>
+                    <a href="https://www.digitalocean.com" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#digital-ocean"/></svg>
                         <span class="link-text">DigitalOcean</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
-                    <a href="https://account.termius.com/login" class="link">
-                        <i class="fas fa-terminal"></i>
+                    <a href="https://termius.com" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#terminal"/></svg>
                         <span class="link-text">Termius</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
                 </div>
-            </div>
+            </section>
 
             <!-- Cofre de Senhas -->
-            <div class="section">
+            <section class="section">
                 <div class="section-header">
-                    <h2>Segurança & Senhas</h2>
+                    <h2>Segurança e Senhas</h2>
                     <span class="category-count">1 link</span>
                 </div>
                 <div class="links">
-                    <a href="https://bitwarden.com" class="link">
-                        <i class="fas fa-key"></i>
+                    <a href="https://bitwarden.com" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#key"/></svg>
                         <span class="link-text">Bitwarden</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
                 </div>
-            </div>
+            </section>
 
             <!-- Monetização -->
-            <div class="section">
+            <section class="section">
                 <div class="section-header">
                     <h2>Monetização</h2>
                     <span class="category-count">3 links</span>
                 </div>
                 <div class="links">
-                    <a href="https://github.com/sponsors/estevam5s/dashboard" class="link">
-                        <i class="fab fa-github"></i>
+                    <a href="https://github.com/sponsors/estevam5s" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#github"/></svg>
                         <span class="link-text">GitHub Sponsors</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
-                    <a href="https://www.patreon.com/profile?u=148884361" class="link">
-                        <i class="fab fa-patreon"></i>
+                    <a href="https://www.patreon.com/profile?u=148884361" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#patreon"/></svg>
                         <span class="link-text">Patreon</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
-                    <a href="https://buymeacoffee.com/estevamsl/extras" class="link">
-                        <i class="fas fa-coffee"></i>
+                    <a href="https://buymeacoffee.com/estevamsl/extras" class="link" target="_blank" rel="noopener noreferrer">
+                        <svg class="ic" aria-hidden="true"><use href="/icones.svg#coffee"/></svg>
                         <span class="link-text">Buy Me a Coffee</span>
-                        <div class="link-hover-effect"></div>
+                        <span class="link-hover-effect" aria-hidden="true"></span>
                     </a>
                 </div>
-            </div>
+            </section>
         </div>
-    </div>
+    </main>
 
-    <button id="scrollToTop" class="scroll-top">
+    <footer class="rodape"><div><p>© 2026 Estevam Souza. <a href="https://www.estevamsouza.com.br/contact">Contato</a></p><nav aria-label="Documentos legais"><ul><li><a href="/legal/termos">Termos de uso</a></li><li><a href="/legal/privacidade">Privacidade</a></li><li><a href="/legal/cookies">Cookies</a></li><li><a href="/legal/lgpd">LGPD</a></li><li><a href="/legal/licenca">Licença de uso</a></li><li><a href="/legal/dados">Tratamento de dados</a></li><li><a href="/legal/retencao">Retenção e descarte</a></li><li><a href="/legal/sla">SLA</a></li><li><a href="/legal/seguranca-informacao">Segurança da informação</a></li></ul></nav></div></footer>
+
+    <button id="scrollToTop" class="scroll-top" type="button" aria-label="Voltar ao topo">
         <div class="scroll-top-background"></div>
-        <i class="fas fa-arrow-up"></i>
+        <svg class="ic" aria-hidden="true"><use href="/icones.svg#arrow-up"/></svg>
     </button>
 
     <script>
@@ -535,6 +505,7 @@
                         counter.textContent = `${visibleLinks} link${visibleLinks !== 1 ? 's' : ''}`;
                     }
                 });
+                document.getElementById('aviso').textContent = [...links].some(l => l.classList.contains('visible')) ? '' : 'Nenhum link com esse nome.';
             }, 300);
         });
 
@@ -559,7 +530,7 @@
         scrollToTop.addEventListener('click', () => {
             window.scrollTo({
                 top: 0,
-                behavior: 'smooth'
+                behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'
             });
         });
     </script>
