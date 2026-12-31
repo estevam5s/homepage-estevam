@@ -385,3 +385,6 @@ a:focus-visible, button:focus-visible, .search-input:focus-visible { outline: 3p
 .rodape ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0.3rem 1.6rem; }
 .rodape a { color: inherit; display: inline-block; padding: 0.4rem 0; text-underline-offset: 4px; }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+/* logo no topo */
+.marca{position:relative;z-index:2;max-width:1200px;margin:0 auto;padding:20px 20px 0}.marca a{display:inline-flex;align-items:center;gap:12px;color:#e8fffd;font-weight:700;font-size:1.05rem;letter-spacing:-.01em;text-decoration:none}.marca img{border-radius:10px}.marca a:focus-visible{outline:2px solid #5ff0e2;outline-offset:6px;border-radius:8px}

@@ -103,7 +103,7 @@ streamlit run streamlit/app.py           # versão em Python
 ```text
 index.html                 a página e a busca
 styles.css                 visual
-favicon.png e profile.png  foto
+icone.svg e profile.png  foto
 streamlit/                 a versão em Python, com README próprio
 ```
 
